@@ -4,6 +4,7 @@
 
 # 将源代码添加到此项目的可执行文件。
 add_executable (TSearchCpp "TSearchCpp.cpp" "TSearchCpp.h")
+target_include_directories(TSearchCpp PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/../libs/cxxopts/include)
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET TSearchCpp PROPERTY CXX_STANDARD 20)
