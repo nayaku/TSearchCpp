@@ -1,6 +1,7 @@
 {
   "dependencies": [
+    "indicators",
     "libarchive",
-    "indicators"
+    "cxxopts"
   ]
 }

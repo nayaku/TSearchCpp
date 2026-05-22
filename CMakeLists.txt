@@ -13,4 +13,3 @@ project ("TSearchCpp")
 
 # 包含子项目。
 add_subdirectory ("TSearchCpp")
-add_subdirectory ("libs/cxxopts")
