@@ -21,10 +21,10 @@ int main(int argc, char* argv[])
 
 	auto result = options.parse(argc, argv);
 
-	if (result.count("h"))
+	if (result.count("h") || !result.count("d"))
 	{
 		cout << options.help() << endl;
-		return 0;
+		return result.count("h") ? 0 : 1;
 	}
 
 	string directory = result["d"].as<string>();

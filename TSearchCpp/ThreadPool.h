@@ -7,7 +7,6 @@
 #include <atomic>
 #include <queue>
 #include <vector>
-#include <syncstream>
 #include <functional>
 inline std::size_t default_thread_pool_size() noexcept;
 class ThreadPool
